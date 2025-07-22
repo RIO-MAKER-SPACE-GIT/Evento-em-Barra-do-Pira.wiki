@@ -1,0 +1,1 @@
+https://weatherballoons.net/choosing-the-best-cameras-for-weather-balloons-a-practical-guide/
