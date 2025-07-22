@@ -1,5 +1,6 @@
 https://weatherballoons.net/choosing-the-best-cameras-for-weather-balloons-a-practical-guide/
 https://www.reddit.com/r/Lora/comments/va1r8s/is_it_posable_to_transmit_video_long_range_with/
+https://www.youtube.com/watch?v=ylX05Ldg6e0
 
 # Relatório: Tecnologias de Câmeras e Transmissão de Vídeo para Balões
 
